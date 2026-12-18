@@ -1,102 +1,176 @@
-\# CartIQ — AI-Powered E-Commerce Intelligence
+\&#x20;\\<div align="center">
 
 
 
-\*\*Predict purchase intention. Understand customer behavior. Improve conversions.\*\*
+\\<img src="cartiq-logo.png" width="120" alt="CartIQ Logo">
 
 
 
-CartIQ is an AI-powered e-commerce analytics platform that predicts whether a website visitor is likely to make a purchase. It combines machine learning, session behavior analysis, and an interactive dashboard to help businesses understand customer purchase intent.
+\# CartIQ
 
 
 
-\## Features
+\### AI-POWERED E-COMMERCE INTELLIGENCE
 
 
 
-\- \*\*Purchase Prediction:\*\* Predict purchase or non-purchase outcomes from visitor session data.
-
-\- \*\*Purchase Probability:\*\* View purchase and non-purchase probability percentages.
-
-\- \*\*Analytics Dashboard:\*\* Explore e-commerce session and customer behavior insights.
-
-\- \*\*Model Performance:\*\* Access model performance information.
-
-\- \*\*Interactive Interface:\*\* Modern dashboard built with Next.js.
-
-\- \*\*REST API:\*\* FastAPI backend for predictions and analytics.
+\*\*Predict Purchase Intent. Understand Customers. Optimize Conversions.\*\*
 
 
 
-\## Technology Stack
+\\<br>
 
 
 
-| Component | Technology |
-
-|---|---|
-
-| Frontend | Next.js, React, TypeScript |
-
-| Backend | Python, FastAPI |
-
-| Machine Learning | Scikit-learn |
-
-| Data Processing | Pandas, NumPy |
-
-| Model | Gradient Boosting Classifier |
-
-| Dataset | Online Shoppers Purchasing Intention |
 
 
 
-\## Project Structure
+
+\\
+
+
+
+
+
+\[Explore Repository](https://github.com/zainbest/CartIQ) · \[Report an Issue](https://github.com/zainbest/CartIQ/issues)
+
+
+
+\\</div>
+
+
+
+\---
+
+
+
+\## 🛍️ About CartIQ
+
+
+
+CartIQ is an AI-powered e-commerce intelligence platform designed to predict customer purchase intention through machine learning and website session behavior analysis.
+
+
+
+It transforms visitor activity into actionable insights, helping businesses better understand customer behavior and make data-driven decisions to improve conversion rates.
+
+
+
+\## ✨ Key Features
+
+
+
+| Feature                   | Description                                      |
+
+| :------------------------ | :----------------------------------------------- |
+
+| 🧠 AI Purchase Prediction | Predict whether a visitor is likely to purchase. |
+
+| 📊 Analytics Dashboard    | Explore visitor behavior and shopping patterns.  |
+
+| 🎯 Probability Analysis   | View purchase and non-purchase probabilities.    |
+
+| ⚡ Real-Time API           | Generate predictions through a REST API.         |
+
+| 📈 Model Performance      | Access machine learning performance information. |
+
+| 🎨 Modern Interface       | Interactive dashboard built with Next.js.        |
+
+
+
+\## 🖥️ Technology Stack
+
+
+
+\\<div align="center">
+
+
+
+| Layer            | Technologies                         |
+
+| :--------------- | :----------------------------------- |
+
+| Frontend         | Next.js · React · TypeScript         |
+
+| Backend          | Python · FastAPI                     |
+
+| Machine Learning | Scikit-learn                         |
+
+| Data Processing  | Pandas · NumPy                       |
+
+| Model            | Gradient Boosting Classifier         |
+
+| Dataset          | Online Shoppers Purchasing Intention |
+
+
+
+\\</div>
+
+
+
+\## \&#x20;Architecture
 
 
 
 ```text
 
-CartIQ/
+&#x20;      CUSTOMER SESSION DATA
 
-├── backend/
+&#x20;                │
 
-│   ├── data/
+&#x20;                ▼
 
-│   ├── models/
+&#x20;       DATA PREPROCESSING
 
-│   ├── main.py
+&#x20;                │
 
-│   └── requirements.txt
+&#x20;                ▼
 
-├── frontend/
+&#x20;      MACHINE LEARNING MODEL
 
-│   ├── public/
+&#x20;                │
 
-│   ├── src/
+&#x20;                ▼
 
-│   └── package.json
+&#x20;       PURCHASE PREDICTION
 
-├── model\_comparison.csv
+&#x20;                │
 
-├── online\_shoppers\_cleaned.csv
+&#x20;         ┌──────┴──────┐
 
-├── online\_shoppers\_model.pkl
+&#x20;         ▼             ▼
 
-├── online\_shoppers\_scaler.pkl
+&#x20;      PURCHASE     NO PURCHASE
 
-├── requirements.txt
+&#x20;         │             │
 
-└── app.py
+&#x20;         └──────┬──────┘
+
+&#x20;                ▼
+
+&#x20;         FASTAPI BACKEND
+
+&#x20;                │
+
+&#x20;                ▼
+
+&#x20;         CARTIQ DASHBOARD
+
+&#x20;                │
+
+&#x20;                ▼
+
+&#x20;        BUSINESS INSIGHTS
 
 ```
 
 
 
-\## Getting Started
+\## \&#x20;Getting Started
 
 
 
-\### 1. Clone the repository
+\### 1. Clone the project
 
 
 
@@ -110,7 +184,7 @@ cd CartIQ
 
 
 
-\### 2. Set up the Python environment
+\### 2. Backend setup
 
 
 
@@ -122,7 +196,7 @@ python -m venv .venv
 
 
 
-Activate it on Windows:
+Activate the environment on Windows:
 
 
 
@@ -146,11 +220,7 @@ pip install -r backend/requirements.txt
 
 
 
-\### 3. Start the backend
-
-
-
-From the project root:
+Start the backend:
 
 
 
@@ -162,15 +232,11 @@ python -m uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000
 
 
 
-API documentation:
+API documentation: \[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
 
 
-http://127.0.0.1:8000/docs
-
-
-
-\### 4. Start the frontend
+\### 3. Frontend setup
 
 
 
@@ -190,79 +256,121 @@ npm run dev
 
 
 
-Open:
+Open the application:
 
 
 
-http://localhost:3000
+\[\*\*http://localhost:3000\*\*](http://localhost:3000)
 
 
 
-\## API Endpoints
+\## \&#x20; API Endpoints
 
 
 
-| Method | Endpoint | Purpose |
+| Method | Endpoint           | Description           |
 
-|---|---|---|
+| :----: | :----------------- | :-------------------- |
 
-| GET | `/api/health` | Backend and model health |
+|   GET  | `/api/health`      | System health         |
 
-| GET | `/api/overview` | Dashboard overview |
+|   GET  | `/api/overview`    | Dashboard overview    |
 
-| GET | `/api/analytics` | Analytics data |
+|   GET  | `/api/analytics`   | Analytics information |
 
-| GET | `/api/performance` | Model performance |
+|   GET  | `/api/performance` | Model performance     |
 
-| GET | `/api/metadata` | Prediction input metadata |
+|   GET  | `/api/metadata`    | Input metadata        |
 
-| POST | `/api/predict` | Purchase intention prediction |
-
-
-
-\## Machine Learning
+|  POST  | `/api/predict`     | Purchase prediction   |
 
 
 
-CartIQ uses the Online Shoppers Purchasing Intention dataset to develop a machine learning model.
+\## \&#x20;Machine Learning
 
 
 
-The prediction pipeline processes visitor behavior features, transforms input data into the model's expected feature format, and returns a purchase prediction with probability estimates.
+CartIQ uses the Online Shoppers Purchasing Intention dataset.
 
 
 
-Model evaluation results are included in `model\_comparison.csv`.
+The prediction pipeline processes visitor session features and generates:
 
 
 
-\## Project Vision
+\- Purchase prediction
+
+\- Non-purchase prediction
+
+\- Purchase probability
+
+\- Non-purchase probability
 
 
 
-CartIQ aims to help e-commerce businesses make smarter, data-driven decisions by identifying purchase intent, understanding visitor behavior, and supporting strategies that improve customer experience and conversion rates.
+The trained Gradient Boosting model and scaler are included in the repository.
 
 
 
-Future development includes real-time store integration, cart abandonment analysis, personalized recommendations, and conversion optimization.
+Model comparison results are available in `model\_comparison.csv`.
 
 
 
-\## Author
+\## \&#x20;Future Development
 
 
 
-\*\*Hayder Abas\*\*
+\- Real-time e-commerce integration
+
+\- Shopping cart abandonment prediction
+
+\- Personalized product recommendations
+
+\- Intelligent discount and promotion strategies
+
+\- Checkout optimization
+
+\- Conversion and revenue analytics
 
 
 
-GitHub: \[@zainbest](https://github.com/zainbest)
+\## 👨‍💻 Developer
 
 
 
-\## License
+\\<div align="center">
 
 
 
-A license has not yet been selected for this project.
+\*\*HAYDER ABAS\*\*
+
+
+
+AI \& Machine Learning Project Developer
+
+
+
+
+
+
+
+\\</div>
+
+
+
+\---
+
+
+
+\\<div align="center">
+
+
+
+\*\*CARTIQ — TURNING SHOPPING DATA INTO SMARTER DECISIONS.\*\*
+
+
+
+\\</div>
+
+
 
