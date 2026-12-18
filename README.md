@@ -1,12 +1,12 @@
-&#x20;<div align="center">
+\&#x20;\\<div align="center">
 
 
 
-<img src="cartiq-logo.png" width="150" alt="CartIQ Logo">
+\\<img src="cartiq-logo.png" width="110" alt="CartIQ">
 
 
 
-\# CARTIQ
+\# CartIQ
 
 
 
@@ -14,31 +14,25 @@
 
 
 
-\*\*An AI-powered platform for understanding customer purchase intent and improving e-commerce performance.\*\*
+\*\*Understand customer behavior. Predict purchase intent. Make smarter e-commerce decisions.\*\*
 
 
 
-<br>
 
 
 
-!\[Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
 
-!\[Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=next.js\&logoColor=white)
-
-!\[FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)
-
-!\[Machine Learning](https://img.shields.io/badge/Machine\_Learning-00A878?style=flat-square)
-
-!\[Status](https://img.shields.io/badge/Status-Active\_Development-16A34A?style=flat-square)
+\\
 
 
 
-\[\*\*VIEW SOURCE CODE →\*\*](https://github.com/zainbest/CartIQ)
+
+
+\[EXPLORE CARTIQ](https://github.com/zainbest/CartIQ) · \[REPORT AN ISSUE](https://github.com/zainbest/CartIQ/issues)
 
 
 
-</div>
+\\</div>
 
 
 
@@ -46,215 +40,257 @@
 
 
 
-\## THE PROBLEM
+\## 01 / THE VISION
 
 
 
-Every visitor represents a potential customer. But not every visitor makes a purchase.
+\### Every click tells a story. CartIQ helps businesses understand it.
 
 
 
-E-commerce businesses collect enormous amounts of browsing data, yet understanding which visitors are likely to buy remains a challenge.
+Online stores generate valuable customer behavior data every day. But understanding which visitors are ready to purchase — and which sessions may not convert — is a major challenge.
 
 
 
-\## THE CARTIQ SOLUTION
+\*\*CartIQ turns visitor behavior into purchase intelligence.\*\*
 
 
 
-CartIQ transforms shopping-session data into purchase-intention predictions and actionable business insights.
+Using machine learning, it analyzes shopping-session characteristics and estimates the likelihood of a purchase, helping businesses move toward smarter, data-driven decisions.
 
 
 
-It uses machine learning to analyze customer behavior, estimate purchase probability, and help businesses make smarter decisions.
+\## 02 / WHAT CARTIQ DOES
 
 
 
-\## PLATFORM CAPABILITIES
+| INTELLIGENCE             | CAPABILITY                                                            |
 
+| ------------------------ | --------------------------------------------------------------------- |
 
+| 🧠 Purchase Prediction   | Predict whether a shopping session is likely to result in a purchase. |
 
-<table>
+| 🎯 Probability Analysis  | Estimate purchase and non-purchase probabilities.                     |
 
-<tr>
+| 📊 Customer Analytics    | Explore visitor activity and shopping behavior.                       |
 
-<td width="50%">
+| ⚡ Prediction API         | Serve predictions through a FastAPI backend.                          |
 
+| 📈 Model Insights        | Access model performance and comparison results.                      |
 
+| 💻 Interactive Dashboard | Explore results through a modern Next.js interface.                   |
 
-\### 🧠 Purchase Intelligence
 
 
+\## 03 / THE TECHNOLOGY
 
-Predict whether a visitor is likely to purchase using machine learning.
 
 
+| SYSTEM               | TECHNOLOGY                           |
 
-</td>
+| -------------------- | ------------------------------------ |
 
-<td width="50%">
+| User Interface       | Next.js · React · TypeScript         |
 
+| Backend Services     | Python · FastAPI                     |
 
+| Machine Learning     | Scikit-learn                         |
 
-\### 📊 Business Analytics
+| Data Processing      | Pandas · NumPy                       |
 
+| Prediction Algorithm | Gradient Boosting Classifier         |
 
+| Training Dataset     | Online Shoppers Purchasing Intention |
 
-Explore shopping behavior and session-level analytics.
 
 
+\## 04 / HOW IT WORKS
 
-</td>
 
-</tr>
 
-<tr>
+```text
 
-<td width="50%">
+┌──────────────────────────────┐
 
+│      CUSTOMER SESSION        │
 
+│    Browsing \& Behavior Data  │
 
-\### 🎯 Probability Insights
+└──────────────┬───────────────┘
 
+&#x20;              ▼
 
+┌──────────────────────────────┐
 
-Understand purchase and non-purchase probability for each prediction.
+│       DATA PROCESSING         │
 
+│   Feature Transformation     │
 
+└──────────────┬───────────────┘
 
-</td>
+&#x20;              ▼
 
-<td width="50%">
+┌──────────────────────────────┐
 
+│      ML PREDICTION ENGINE     │
 
+│   Gradient Boosting Model    │
 
-\### ⚡ Prediction API
+└──────────────┬───────────────┘
 
+&#x20;              ▼
 
+┌──────────────────────────────┐
 
-Connect prediction capabilities through a FastAPI backend.
+│     PURCHASE INTELLIGENCE    │
 
+│ Prediction + Probabilities  │
 
+└──────────────┬───────────────┘
 
-</td>
+&#x20;              ▼
 
-</tr>
+┌──────────────────────────────┐
 
-<tr>
+│       CARTIQ DASHBOARD       │
 
-<td width="50%">
+│     Analytics \& Insights     │
 
+└──────────────────────────────┘
 
+```
 
-\### 📈 Model Evaluation
 
 
+\## 05 / GETTING STARTED
 
-Access model performance and comparison information.
 
 
+\*\*Requirements:\*\* Python, Node.js and npm.
 
-</td>
 
-<td width="50%">
 
+\*\*Clone the repository\*\*
 
 
-\### 💻 Modern Dashboard
 
+```bash
 
+git clone https://github.com/zainbest/CartIQ.git
 
-Interact with an analytics interface built with Next.js and TypeScript.
+cd CartIQ
 
+```
 
 
-</td>
 
-</tr>
+\*\*Set up the backend\*\*
 
-</table>
 
 
+```powershell
 
-\## HOW CARTIQ WORKS
+python -m venv .venv
 
+.venv\\Scripts\\Activate.ps1
 
+pip install -r backend/requirements.txt
 
-<div align="center">
+```
 
 
 
-\*\*01 — CUSTOMER BEHAVIOR\*\*
+\*\*Run the API\*\*
 
 
 
-<br>↓<br>
+```powershell
 
+python -m uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000
 
+```
 
-\*\*02 — DATA PROCESSING\*\*
 
 
+API documentation: \[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
-<br>↓<br>
 
 
+\*\*Run the frontend in a second terminal\*\*
 
-\*\*03 — MACHINE LEARNING\*\*
 
 
+```powershell
 
-<br>↓<br>
+cd frontend
 
+npm install
 
+npm run dev
 
-\*\*04 — PURCHASE INTELLIGENCE\*\*
+```
 
 
 
-<br>↓<br>
+Open \[http://localhost:3000](http://localhost:3000)
 
 
 
-\*\*05 — BUSINESS INSIGHTS\*\*
+\## 06 / API REFERENCE
 
 
 
-</div>
+| METHOD | ENDPOINT           | DESCRIPTION         |
 
+| :----: | ------------------ | ------------------- |
 
+|  `GET` | `/api/health`      | System health       |
 
-\## TECHNOLOGY
+|  `GET` | `/api/overview`    | Dashboard overview  |
 
+|  `GET` | `/api/analytics`   | Customer analytics  |
 
+|  `GET` | `/api/performance` | Model performance   |
 
-| Category | Stack |
+|  `GET` | `/api/metadata`    | Input metadata      |
 
-|---|---|
+| `POST` | `/api/predict`     | Purchase prediction |
 
-| Frontend | Next.js · React · TypeScript |
 
-| Backend | Python · FastAPI |
 
-| Machine Learning | Scikit-learn |
+\## 07 / DEVELOPMENT ROADMAP
 
-| Data Processing | Pandas · NumPy |
 
-| ML Algorithm | Gradient Boosting Classifier |
 
-| Dataset | Online Shoppers Purchasing Intention |
+\- \[ ] Machine learning prediction pipeline
 
+\- \[ ] Model integration with FastAPI
 
+\- \[ ] Interactive Next.js dashboard
 
-\## PROJECT STRUCTURE
+\- \[ ] Purchase probability analysis
+
+\- \[ ] GitHub repository
+
+\- \[ ] Live e-commerce platform integration
+
+\- \[ ] Cart abandonment intelligence
+
+\- \[ ] Personalized product recommendations
+
+\- \[ ] Intelligent conversion optimization
+
+\- \[ ] Business impact measurement
+
+
+
+\## 08 / PROJECT STRUCTURE
 
 
 
 ```text
 
 CartIQ/
-
-│
 
 ├── backend/
 
@@ -266,8 +302,6 @@ CartIQ/
 
 │   └── requirements.txt
 
-│
-
 ├── frontend/
 
 │   ├── public/
@@ -275,8 +309,6 @@ CartIQ/
 │   ├── src/
 
 │   └── package.json
-
-│
 
 ├── model\_comparison.csv
 
@@ -294,163 +326,31 @@ CartIQ/
 
 
 
-\## GET STARTED
-
-
-
-\*\*1. Clone CartIQ\*\*
-
-
-
-```bash
-
-git clone https://github.com/zainbest/CartIQ.git
-
-cd CartIQ
-
-```
-
-
-
-\*\*2. Install backend dependencies\*\*
-
-
-
-```powershell
-
-python -m venv .venv
-
-.venv\\Scripts\\Activate.ps1
-
-pip install -r backend/requirements.txt
-
-```
-
-
-
-\*\*3. Launch the backend\*\*
-
-
-
-```powershell
-
-python -m uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000
-
-```
-
-
-
-API documentation: http://127.0.0.1:8000/docs
-
-
-
-\*\*4. Launch the frontend\*\*
-
-
-
-Open another terminal:
-
-
-
-```powershell
-
-cd frontend
-
-npm install
-
-npm run dev
-
-```
-
-
-
-Open http://localhost:3000
-
-
-
-\## API REFERENCE
-
-
-
-| Method | Endpoint | Function |
-
-|---|---|---|
-
-| GET | `/api/health` | System health |
-
-| GET | `/api/overview` | Dashboard overview |
-
-| GET | `/api/analytics` | Analytics |
-
-| GET | `/api/performance` | Model performance |
-
-| GET | `/api/metadata` | Input metadata |
-
-| POST | `/api/predict` | Purchase prediction |
-
-
-
-\## ROADMAP
-
-
-
-\- \[x] Machine learning prediction pipeline
-
-\- \[x] FastAPI backend
-
-\- \[x] Interactive Next.js dashboard
-
-\- \[x] Purchase probability output
-
-\- \[x] GitHub project setup
-
-\- \[ ] Live e-commerce integration
-
-\- \[ ] Shopping cart abandonment intelligence
-
-\- \[ ] Personalized product recommendations
-
-\- \[ ] Conversion optimization engine
-
-\- \[ ] Business impact measurement
-
-
-
-\## BUILT BY
-
-
-
-<div align="center">
-
-
-
-\*\*HAYDER ABAS\*\*
-
-
-
-AI \& Machine Learning Developer
-
-
-
-\[GitHub Profile](https://github.com/zainbest)
-
-
-
-<br>
-
-
-
 \---
 
 
 
-\### CARTIQ
+\\<div align="center">
 
 
 
-\*\*SEE THE INTENT. UNDERSTAND THE CUSTOMER. IMPROVE THE CONVERSION.\*\*
+\### BUILT BY HAYDER ABAS
 
 
 
-</div>
+\[GitHub](https://github.com/zainbest)
+
+
+
+\*\*CARTIQ\*\*
+
+
+
+\*SEE THE INTENT. UNDERSTAND THE CUSTOMER. IMPROVE THE CONVERSION.\*
+
+
+
+\\</div>
+
+
 
