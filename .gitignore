@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Next.js
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+
+# Backups
+CartIQ-backup/
+frontend_backup_*/
+app_backup.py
+
+# System
+.DS_Store
+Thumbs.db
+
+**/CartIQ-logo-backup/
